@@ -1,4 +1,4 @@
-"""Use the prefilll KV cache to devode one additional token"""
+"""Use the prefill KV cache to decode one additional token"""
 
 import torch
 
@@ -98,7 +98,7 @@ def main() -> None:
             f"but got {actual_token_ids}"
         )
 
-    print("MMatches the first two HF reference tokens: yes")
+    print("Matches the first two HF reference tokens: yes")
 
 
 if __name__ == "__main__":

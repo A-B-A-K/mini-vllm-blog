@@ -27,12 +27,12 @@ class Scheduler:
     def schedule(self) -> list[Request]:
         """Fill every available batch slot in fifo order"""
         available_slots = self.max_batch_size - len(self.running_requests)
-        request_to_admit = min(
+        requests_to_admit = min(
             available_slots,
             len(self.waiting_requests),
         )
 
-        for _ in range(request_to_admit):
+        for _ in range(requests_to_admit):
             request = self.waiting_requests.popleft()
             request.start()
             self.running_requests.append(request)

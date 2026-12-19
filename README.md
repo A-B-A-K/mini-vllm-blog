@@ -2,10 +2,10 @@
 
 This repo builds a minimal LLM inference engine one mechanism at a time.
 
-We use pretrained model weights and gradually implemement the code that surrounds the model during generation. The objective is not to reproduce production vLLM but to understand why mechanisms such as batching, scheduling and KV-cache management exist by building minimal versions ourselves.
+We use pretrained model weights and gradually implement the code that surrounds the model during generation. The objective is not to reproduce production vLLM but to understand why mechanisms such as batching, scheduling and KV-cache management exist by building minimal versions ourselves.
 
 ## Experiment series
-The project is divided into three rounds. Each introducing a larger inference-engine problem and supports a separate blog post. 
+The project is divided into three rounds. Each round introduces a larger inference-engine problem and supports a separate blog post. 
 
 1. Static Batching: What happens when multiple requests run as one fixed batch
 2. Continuous Batching: How can requests enter and leave while generation continues?
@@ -19,9 +19,9 @@ The order of experiments is part of the repo's design. The first script relies o
 ```
 mini_vllm/      Reusable inference-engine implementation
 experiments/    Experiments grouped by round and blog post
-tests/          Focused correctness test
+tests/          Focused correctness tests
 ```
-Completed experiment scripts remain snapshots of how much of the inference engine had been implemented at that point. Reusable behavior moves into `mini_vllm/` so the next experiment can extend it without hiding the pgression from the reader.
+Completed experiment scripts remain snapshots of how much of the inference engine had been implemented at that point. Reusable behavior moves into `mini_vllm/` so the next experiment can extend it without hiding the progression from the reader.
 
 ## Current round
 Round 1 builds the most naive multi-request inference engine:
@@ -44,9 +44,9 @@ python -m pip install -e ".[dev]"
 Run the project checks
 ```
 pytest
-ruff check.
+ruff check .
 ```
-Experiments are run form the repository root
+Experiments are run from the repository root
 ```
 python experiments/<round>/<experiment>.py
 ```
