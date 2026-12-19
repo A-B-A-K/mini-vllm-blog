@@ -1,4 +1,4 @@
-"""Small and reusble blocks for autoregressive generation"""
+"""Small and reusable blocks for autoregressive generation"""
 
 from typing import Any, Optional
 
@@ -56,11 +56,11 @@ def decode_one_token(
     cache_position: Tensor,
     position_ids: Optional[Tensor] = None
 ) -> Any:
-    """Prcess one new token while reusing the keys and values already cached"""
+    """Process one new token while reusing the keys and values already cached"""
     if input_ids.ndim != 2 or input_ids.shape[1] != 1:
         raise ValueError(
             "Expected one token per batch item shaped [batch, 1], "
-            f"But receibed {tuple(input_ids.shape)}"
+            f"but received {tuple(input_ids.shape)}"
         )
 
     return model(

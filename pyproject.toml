@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "mini-vllm-blog"
 version = "0.1.0"
-description = "A minimal LLM inmference engine built for learning"
+description = "A minimal LLM inference engine built for learning"
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = [

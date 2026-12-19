@@ -1,4 +1,4 @@
-"""Reproduce HF generation with an explicit greed decode loop"""
+"""Reproduce HF generation with an explicit greedy decode loop"""
 
 from mini_vllm.generation import generate_greedy
 from mini_vllm.model_loader import load_model_and_tokenizer
@@ -30,7 +30,7 @@ def main() -> None:
 
     print(f"Device {device}")
     print(f"data type {model.dtype}")
-    print(f"prompt token IDS {input_ids[0].tolist()}")
+    print(f"prompt token IDs {input_ids[0].tolist()}")
     print(f"generated token ids {actual_token_ids}")
     print(
         f"generated tokens {tokenizer.convert_ids_to_tokens(actual_token_ids)}"

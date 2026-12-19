@@ -97,14 +97,14 @@ def generate_static_batch(
         model: nn.Module,
         input_ids: Tensor,
         attention_mask: Tensor,
-        output_lenghts: list[int],
+        output_lengths: list[int],
 ) -> Tensor: 
     """Keep every request active until the longest request is complete"""
     return generate_greedy(
         model=model,
         input_ids=input_ids,
         attention_mask=attention_mask,
-        max_new_tokens=max(output_lenghts),
+        max_new_tokens=max(output_lengths),
     )
 
 

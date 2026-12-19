@@ -85,7 +85,7 @@ def prefill_batch(
     pad_token_id: int,
     device: torch.device,
 ) -> ActiveBatch:
-    """Prefill schedule requests together and retain their shared cache"""
+    """Prefill scheduled requests together and retain their shared cache"""
     input_ids, attention_mask = build_batch_inputs(
         requests=requests,
         pad_token_id=pad_token_id,

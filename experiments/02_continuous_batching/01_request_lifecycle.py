@@ -50,7 +50,7 @@ def main() -> None:
     if request.status is not RequestStatus.FINISHED:
         raise RuntimeError("The request did not reach its output limit")
 
-    print(f"\n Completed text {PROMPT + generated_text}")
+    print(f"\nCompleted text {PROMPT + generated_text}")
 
 
 if __name__ == "__main__":

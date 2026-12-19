@@ -1,4 +1,4 @@
-"""Generrate reference output using HF's generation engine"""
+"""Generate reference output using HF's generation engine"""
 
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer

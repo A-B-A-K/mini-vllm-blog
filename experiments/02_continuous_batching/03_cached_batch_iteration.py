@@ -26,7 +26,7 @@ def print_requests(
         continuation = tokenizer.decode(request.generated_token_ids)
         print(
             f"{request.request_id}"
-            f"\nIDs={request.generated_token_ids}, "
+            f"\nIDs={request.generated_token_ids}"
             f"\ntext={continuation}"
         )
 
